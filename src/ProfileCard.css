@@ -1,0 +1,360 @@
+/* ProfileCard.css - Milk Tea Theme Edition */
+.profile-card {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: var(--card-glow);
+    background: var(--bg-gradient);
+    color: var(--text-on-primary);
+    font-family: 'Arial', sans-serif;
+    position: relative;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    background: #fff8f2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    color: var(--primary);
+    font-weight: bold;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    animation: floatIn .6s ease both;
+}
+
+.profile-name {
+    margin: 10px 0;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.student-id {
+    background: var(--chip-bg);
+    padding: 5px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    font-size: 14px;
+}
+
+.profile-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.info-item {
+    background: var(--chip-bg);
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.info-label {
+    font-size: 12px;
+    opacity: 0.8;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.info-value {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.profile-section {
+    margin: 20px 0;
+}
+
+.profile-section h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.hobbies-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.hobby-item {
+    background: var(--chip-bg);
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.hobby-item:hover {
+    background: var(--chip-bg-hover);
+    transform: translateY(-2px);
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+}
+
+.skill-tag {
+    background: var(--chip-bg);
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.skill-tag:hover {
+    background: var(--chip-bg-hover);
+    transform: scale(1.05);
+}
+
+.contact-button {
+    width: 100%;
+    padding: 12px;
+    background: #fff8f2;
+    color: var(--primary);
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+.contact-button:hover {
+    background: #f3e0d1;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(181, 131, 90, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .profile-card {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    .profile-info {
+        grid-template-columns: 1fr;
+    }
+
+    .skills {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* === Theme variables (Milk Tea) =============================== */
+:root {
+    --bg-gradient: linear-gradient(135deg, #d8b192 0%, #b5835a 100%);
+    --text-on-primary: #ffffff;
+    --primary: #b5835a;
+    --chip-bg: rgba(255, 255, 255, 0.25);
+    --chip-bg-hover: rgba(255, 255, 255, 0.4);
+    --card-glow: 0 4px 15px rgba(181, 131, 90, 0.25);
+}
+
+/* === Dark Mode (Milk Tea Night) =============================== */
+:root.dark {
+    --bg-gradient: linear-gradient(145deg, #3b2f28 0%, #5b4636 100%);
+    --text-on-primary: #f7e9dd;
+    --primary: #e0b394;
+    --chip-bg: rgba(255, 255, 255, 0.18);
+    --chip-bg-hover: rgba(255, 255, 255, 0.3);
+    --card-glow: 0 8px 28px rgba(0, 0, 0, 0.55);
+}
+
+/* === Theme Toggle ================================================= */
+.theme-toggle {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    border: none;
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    background: #fff8f2;
+    color: var(--primary);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    transition: all .2s ease;
+}
+
+.theme-toggle:hover {
+    background: #f3e0d1;
+    transform: translateY(-2px);
+}
+
+.theme-toggle:active {
+    transform: translateY(0);
+}
+
+/* === Social Media Links ========================================== */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--chip-bg);
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: all .2s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.social-links a:hover {
+    background: var(--chip-bg-hover);
+    transform: translateY(-2px) scale(1.08);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+/* === Achievement Badges ========================================== */
+.badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .2px;
+    background: var(--chip-bg);
+    color: var(--text-on-primary);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    transition: background .25s ease;
+}
+
+.badge:hover {
+    background: var(--chip-bg-hover);
+}
+
+/* === Badge Variants ========================================== */
+.badge.gold {
+    background: linear-gradient(90deg, #f7d59c, #e6b878);
+    color: #4a2e05;
+}
+
+.badge.silver {
+    background: linear-gradient(90deg, #e7e4e1, #d0ccc8);
+    color: #3b2f28;
+}
+
+.badge.bronze {
+    background: linear-gradient(90deg, #e2b798, #d3a06e);
+    color: #3b2f28;
+}
+
+/* === Animations =================================================== */
+@keyframes floatIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px) scale(.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes pulseRing {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 255, 255, .45);
+    }
+    70% {
+        box-shadow: 0 0 0 12px rgba(255, 255, 255, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+    }
+}
+
+/* === Modal =================================================== */
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .55);
+    z-index: 1000;
+}
+
+.contact-modal {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 16px;
+    z-index: 1001;
+}
+
+.contact-card {
+    position: relative;
+    width: min(560px, 94vw);
+    border-radius: 16px;
+    padding: 20px;
+    background: #fff8f2;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.2), 0 2px 12px rgba(0, 0, 0, 0.05);
+    backdrop-filter: blur(6px);
+    color: #3b2f28;
+}
+
+:root.dark .contact-card {
+    background: #2e2420;
+    color: #f7e9dd;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, .6);
+}
+
+/* Modal buttons */
+.modal-actions button {
+    border: 0;
+    border-radius: 10px;
+    padding: 8px 12px;
+    cursor: pointer;
+    background: #f3e0d1;
+    color: #3b2f28;
+    font-weight: 700;
+}
+
+.modal-actions button.primary {
+    background: var(--primary);
+    color: #fff;
+}
